@@ -1,9 +1,10 @@
-Participantes
-Arquitecto: César Gayo Bravo
-Programadores
-* Manuel Puchades
-* Agustín Torrecilla
-* Alberto García
+## Participantes
+**Arquitecto:** César Gayo Bravo
+
+**Programadores**
+1. Manuel Puchades
+1. Agustín Torrecilla
+1. Alberto García
 
 
 ## Descripción del proyecto
@@ -11,10 +12,10 @@ Programadores
 Proyecto básico de operaciones matemáticas cuyas funcionalidades deben ser ampliadas.
 El proyecto consta de cuatro clases:
 
-* Point, maneja coordenadas de dos dimensiones, ofreciendo diversas funcionalidades
-* User, almacena un identificador, el nombre y el apellido, controlando el formato del mismo y mostrando diferentes representaciones.
-* DecimalCollection, maneja una colección de valores decimales de tipo double.
-* Fraction, maneja fracciones matemáticas.
+* **Point**: maneja coordenadas de dos dimensiones, ofreciendo diversas funcionalidades
+* **User:** almacena un identificador, el nombre y el apellido, controlando el formato del mismo y mostrando diferentes representaciones.
+* **DecimalCollection:** maneja una colección de valores decimales de tipo double.
+* **Fraction:** maneja fracciones matemáticas.
 
 ## Las modificaciones son las siguientes:
 * Point: se debe añadir una tercera variable z con sus métodos asociados.
